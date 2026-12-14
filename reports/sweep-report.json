@@ -1,0 +1,1254 @@
+{
+ "mismatches": [
+  {
+   "type": "LoadImageOutput",
+   "diffs": [
+    [
+     "1",
+     "<node>",
+     "{'class_type': 'LoadImageOutput', 'inputs': {'image': 'map_s",
+     "None"
+    ]
+   ]
+  },
+  {
+   "type": "ShuffleImageTextDataset",
+   "diffs": [
+    [
+     "1",
+     "seed",
+     "randomize",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "CreateHookKeyframesFromFloats",
+   "diffs": [
+    [
+     "1",
+     "floats_strength",
+     "<missing>",
+     -1
+    ]
+   ]
+  },
+  {
+   "type": "Preview3DAdvanced",
+   "diffs": [
+    [
+     "1",
+     "viewport_state",
+     {
+      "image": "",
+      "mask": "",
+      "normal": "",
+      "camera_info": {
+       "position": {
+        "x": 10,
+        "y": 10,
+        "z": 10.000000000000002
+       },
+       "target": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+       },
+       "zoom": 1,
+       "cameraType": "perspective",
+       "quaternion": {
+        "x": -0.2798481423331213,
+        "y": 0.3647051996310008,
+        "z": 0.11591689595929511,
+        "w": 0.8804762392171493
+       },
+       "fov": 35,
+       "aspect": 1,
+       "near": 0.01,
+       "far": 10000,
+       "frustum": {
+        "left": -5,
+        "right": 5,
+        "top": 5,
+        "bottom": -5
+       }
+      },
+      "recording": "",
+      "model_3d_info": []
+     },
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "CustomCombo",
+   "diffs": [
+    [
+     "1",
+     "index",
+     0,
+     "<missing>"
+    ],
+    [
+     "1",
+     "option1",
+     "",
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "ImageCompare",
+   "diffs": [
+    [
+     "1",
+     "compare_view",
+     {
+      "__value__": [
+       "",
+       ""
+      ]
+     },
+     null
+    ]
+   ]
+  },
+  {
+   "type": "CropByBBoxes",
+   "diffs": [
+    [
+     "1",
+     "bboxes",
+     "<missing>",
+     {
+      "x": 0,
+      "y": 0,
+      "width": 512,
+      "height": 512
+     }
+    ]
+   ]
+  },
+  {
+   "type": "ADE_ContextExtras_ContextRef_KeyframeFromList",
+   "diffs": [
+    [
+     "1",
+     "mults_float",
+     "<missing>",
+     -1
+    ]
+   ]
+  },
+  {
+   "type": "ADE_ContextExtras_NaiveReuse_KeyframeFromList",
+   "diffs": [
+    [
+     "1",
+     "mults_float",
+     "<missing>",
+     -1
+    ]
+   ]
+  },
+  {
+   "type": "ADE_LoraHookKeyframeFromStrengthList",
+   "diffs": [
+    [
+     "1",
+     "strengths_float",
+     "<missing>",
+     -1
+    ]
+   ]
+  },
+  {
+   "type": "ADE_CustomCFGKeyframeFromList",
+   "diffs": [
+    [
+     "1",
+     "cfgs_float",
+     "<missing>",
+     -1
+    ]
+   ]
+  },
+  {
+   "type": "ToDetailerPipe",
+   "diffs": [
+    [
+     "1",
+     "Select to add Wildcard",
+     "Select the Wildcard to add to the text",
+     "Select Wildcard \ud83d\udfe2 Full Cache"
+    ]
+   ]
+  },
+  {
+   "type": "ToDetailerPipeSDXL",
+   "diffs": [
+    [
+     "1",
+     "Select to add Wildcard",
+     "Select the Wildcard to add to the text",
+     "Select Wildcard \ud83d\udfe2 Full Cache"
+    ]
+   ]
+  },
+  {
+   "type": "BasicPipeToDetailerPipe",
+   "diffs": [
+    [
+     "1",
+     "Select to add Wildcard",
+     "Select the Wildcard to add to the text",
+     "Select Wildcard \ud83d\udfe2 Full Cache"
+    ]
+   ]
+  },
+  {
+   "type": "BasicPipeToDetailerPipeSDXL",
+   "diffs": [
+    [
+     "1",
+     "Select to add Wildcard",
+     "Select the Wildcard to add to the text",
+     "Select Wildcard \ud83d\udfe2 Full Cache"
+    ]
+   ]
+  },
+  {
+   "type": "EditDetailerPipe",
+   "diffs": [
+    [
+     "1",
+     "Select to add Wildcard",
+     "Select the Wildcard to add to the text",
+     "Select Wildcard \ud83d\udfe2 Full Cache"
+    ]
+   ]
+  },
+  {
+   "type": "EditDetailerPipeSDXL",
+   "diffs": [
+    [
+     "1",
+     "Select to add Wildcard",
+     "Select the Wildcard to add to the text",
+     "Select Wildcard \ud83d\udfe2 Full Cache"
+    ]
+   ]
+  },
+  {
+   "type": "SEGSLabelFilterDetailerHookProvider",
+   "diffs": [
+    [
+     "1",
+     "preset",
+     "all",
+     null
+    ]
+   ]
+  },
+  {
+   "type": "MaskRectArea",
+   "diffs": [
+    [
+     "1",
+     "mask-rect-area-canvas",
+     null,
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "MaskRectAreaAdvanced",
+   "diffs": [
+    [
+     "1",
+     "mask-rect-area-canvas",
+     null,
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "ImpactWildcardProcessor",
+   "diffs": [
+    [
+     "1",
+     "Select to add Wildcard",
+     "Select the Wildcard to add to the text",
+     "Select Wildcard \ud83d\udfe2 Full Cache"
+    ]
+   ]
+  },
+  {
+   "type": "ImpactWildcardEncode",
+   "diffs": [
+    [
+     "1",
+     "Select to add Wildcard",
+     "Select the Wildcard to add to the text",
+     "Select Wildcard \ud83d\udfe2 Full Cache"
+    ]
+   ]
+  },
+  {
+   "type": "ImpactSEGSPicker",
+   "diffs": [
+    [
+     "1",
+     "pick",
+     "image",
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "ImpactSEGSLabelFilter",
+   "diffs": [
+    [
+     "1",
+     "preset",
+     "all",
+     null
+    ]
+   ]
+  },
+  {
+   "type": "LTXVSparseTrackEditor",
+   "diffs": [
+    [
+     "1",
+     "coordinates",
+     "[[{\"x\":307,\"y\":288},{\"x\":311,\"y\":288},{\"x\":314,\"y\":288},{\"x\":317,\"y\":288},{\"x\":321,\"y\":288},{\"x\":324,\"y\":288},{\"x\":328,\"y\":288},{\"x\":331,\"y\":288},{\"x\":335,\"y\":288},{\"x\":338,\"y\":288},{\"x\":341,\"y\":288},{\"x\":345,\"y\":288},{\"x\":348,\"y\":288},{\"x\":352,\"y\":288},{\"x\":355,\"y\":288},{\"x\":358,\"y\":288},{\"x\":362,\"y\":288},{\"x\":365,\"y\":288},{\"x\":369,\"y\":288},{\"x\":372,\"y\":288},{\"x\":375,\"y\":288},{\"x\":379,\"y\":288},{\"x\":382,\"y\":288},{\"x\":386,\"y\":288},{\"x\":389,\"y\":288},{\"x\":393,\"y\":288},{\"x\":396,\"y\":288},{\"x\":399,\"y\":288},{\"x\":403,\"y\":288},{\"x\":406,\"y\":288},{\"x\":410,\"y\":288},{\"x\":413,\"y\":288},{\"x\":416,\"y\":288},{\"x\":420,\"y\":288},{\"x\":423,\"y\":288},{\"x\":427,\"y\":288},{\"x\":430,\"y\":288},{\"x\":433,\"y\":288},{\"x\":437,\"y\":288},{\"x\":440,\"y\":288},{\"x\":444,\"y\":288},{\"x\":447,\"y\":288},{\"x\":451,\"y\":288},{\"x\":454,\"y\":288},{\"x\":457,\"y\":288},{\"x\":461,\"y\":288},{\"x\":464,\"y\":288},{\"x\":468,\"y\":288},{\"x\":471,\"y\":288},{\"x\":474,\"y\":288},{\"x\":478,\"y\":288},{\"x\":481,\"y\":288},{\"x\":485,\"y\":288},{\"x\":488,\"y\":288},{\"x\":492,\"y\":288},{\"x\":495,\"y\":288},{\"x\":498,\"y\":288},{\"x\":502,\"y\":288},{\"x\":505,\"y\":288},{\"x\":509,\"y\":288},{\"x\":512,\"y\":288},{\"x\":515,\"y\":288},{\"x\":519,\"y\":288},{\"x\":522,\"y\":288},{\"x\":526,\"y\":288},{\"x\":529,\"y\":288},{\"x\":532,\"y\":288},{\"x\":536,\"y\":288},{\"x\":539,\"y\":288},{\"x\":543,\"y\":288},{\"x\":546,\"y\":288},{\"x\":550,\"y\":288},{\"x\":553,\"y\":288},{\"x\":556,\"y\":288},{\"x\":560,\"y\":288},{\"x\":563,\"y\":288},{\"x\":567,\"y\":288},{\"x\":570,\"y\":288},{\"x\":573,\"y\":288},{\"x\":577,\"y\":288},{\"x\":580,\"y\":288},{\"x\":584,\"y\":288},{\"x\":587,\"y\":288},{\"x\":591,\"y\":288},{\"x\":594,\"y\":288},{\"x\":597,\"y\":288},{\"x\":601,\"y\":288},{\"x\":604,\"y\":288},{\"x\":608,\"y\":288},{\"x\":611,\"y\":288},{\"x\":614,\"y\":288},{\"x\":618,\"y\":288},{\"x\":621,\"y\":288},{\"x\":625,\"y\":288},{\"x\":628,\"y\":288},{\"x\":631,\"y\":288},{\"x\":635,\"y\":288},{\"x\":638,\"y\":288},{\"x\":642,\"y\":288},{\"x\":645,\"y\":288},{\"x\":649,\"y\":288},{\"x\":652,\"y\":288},{\"x\":655,\"y\":288},{\"x\":659,\"y\":288},{\"x\":662,\"y\":288},{\"x\":666,\"y\":288},{\"x\":669,\"y\":288},{\"x\":672,\"y\":288},{\"x\":676,\"y\":288},{\"x\":679,\"y\":288},{\"x\":683,\"y\":288},{\"x\":686,\"y\":288},{\"x\":689,\"y\":288},{\"x\":693,\"y\":288},{\"x\":696,\"y\":288},{\"x\":700,\"y\":288},{\"x\":703,\"y\":288},{\"x\":707,\"y\":288},{\"x\":710,\"y\":288},{\"x\":713,\"y\":288},{\"x\":717,\"y\":288}]]",
+     "[]"
+    ],
+    [
+     "1",
+     "points_store",
+     "[[{\"x\":307.2,\"y\":288},{\"x\":716.8,\"y\":288}]]",
+     "[]"
+    ]
+   ]
+  },
+  {
+   "type": "AddLatentGuide",
+   "diffs": [
+    [
+     "1",
+     "<class_type>",
+     "LTXVAddGuide",
+     "AddLatentGuide"
+    ]
+   ]
+  },
+  {
+   "type": "BiRefNetRMBG",
+   "diffs": [
+    [
+     "1",
+     "background_color",
+     "#222222",
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "BodySegment",
+   "diffs": [
+    [
+     "1",
+     "background_color",
+     "#222222",
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "ClothesSegment",
+   "diffs": [
+    [
+     "1",
+     "background_color",
+     "#222222",
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "FaceSegment",
+   "diffs": [
+    [
+     "1",
+     "background_color",
+     "#222222",
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "FashionSegmentClothing",
+   "diffs": [
+    [
+     "1",
+     "background_color",
+     "#222222",
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "RMBG",
+   "diffs": [
+    [
+     "1",
+     "background_color",
+     "#222222",
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "SAM2Segment",
+   "diffs": [
+    [
+     "1",
+     "background_color",
+     "#222222",
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "SAM3Segment",
+   "diffs": [
+    [
+     "1",
+     "background_color",
+     "#222222",
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "AILab_SDMatte",
+   "diffs": [
+    [
+     "1",
+     "background_color",
+     "#222222",
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "Segment",
+   "diffs": [
+    [
+     "1",
+     "background_color",
+     "#222222",
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "SegmentV2",
+   "diffs": [
+    [
+     "1",
+     "background_color",
+     "#222222",
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "VHS_LoadVideo",
+   "diffs": [
+    [
+     "1",
+     "choose video to upload",
+     "<missing>",
+     "image"
+    ]
+   ]
+  },
+  {
+   "type": "VHS_LoadVideoFFmpeg",
+   "diffs": [
+    [
+     "1",
+     "choose video to upload",
+     "<missing>",
+     "image"
+    ]
+   ]
+  },
+  {
+   "type": "VHS_LoadImages",
+   "diffs": [
+    [
+     "1",
+     "choose folder to upload",
+     "<missing>",
+     "image"
+    ]
+   ]
+  },
+  {
+   "type": "VHS_LoadAudio",
+   "diffs": [
+    [
+     "1",
+     "audiopreview",
+     "<missing>",
+     {
+      "params": {
+       "start_time": 0,
+       "duration": 0
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "type": "VHS_LoadAudioUpload",
+   "diffs": [
+    [
+     "1",
+     "audiopreview",
+     "<missing>",
+     {
+      "params": {
+       "start_time": 0,
+       "duration": 0
+      }
+     }
+    ],
+    [
+     "1",
+     "choose audio to upload",
+     "<missing>",
+     "image"
+    ]
+   ]
+  },
+  {
+   "type": "VHS_VAEEncodeBatched",
+   "diffs": [
+    [
+     "1",
+     "per_batch",
+     null,
+     16
+    ]
+   ]
+  },
+  {
+   "type": "VHS_VAEDecodeBatched",
+   "diffs": [
+    [
+     "1",
+     "per_batch",
+     null,
+     16
+    ]
+   ]
+  },
+  {
+   "type": "WanVideoPromptExtender",
+   "diffs": [
+    [
+     "1",
+     "seed",
+     "randomize",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "WanVideoPromptExtenderSelect",
+   "diffs": [
+    [
+     "1",
+     "seed",
+     "randomize",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "LandmarksToImage",
+   "diffs": [
+    [
+     "1",
+     "landmarks",
+     "<missing>",
+     {
+      "__value__": []
+     }
+    ]
+   ]
+  },
+  {
+   "type": "DeepTranslatorCLIPTextEncodeNode",
+   "diffs": [
+    [
+     "1",
+     "Show authorization",
+     "authorization_hide",
+     "<missing>"
+    ],
+    [
+     "1",
+     "Show proxy",
+     "proxy_hide",
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "DeepTranslatorTextNode",
+   "diffs": [
+    [
+     "1",
+     "Show authorization",
+     "authorization_hide",
+     "<missing>"
+    ],
+    [
+     "1",
+     "Show proxy",
+     "proxy_hide",
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "GoogleTranslateCLIPTextEncodeNode",
+   "diffs": [
+    [
+     "1",
+     "Manual Trasnlate",
+     "Manual Trasnlate",
+     "<missing>"
+    ],
+    [
+     "1",
+     "text",
+     "",
+     "Manual Trasnlate"
+    ]
+   ]
+  },
+  {
+   "type": "GoogleTranslateTextNode",
+   "diffs": [
+    [
+     "1",
+     "Manual Trasnlate",
+     "Manual Trasnlate",
+     "<missing>"
+    ],
+    [
+     "1",
+     "text",
+     "",
+     "Manual Trasnlate"
+    ]
+   ]
+  },
+  {
+   "type": "PreviewTextNode",
+   "diffs": [
+    [
+     "1",
+     "PreviewTextNode_0",
+     "",
+     "<missing>"
+    ],
+    [
+     "1",
+     "text",
+     "<missing>",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "HexToHueNode",
+   "diffs": [
+    [
+     "1",
+     "HexToHueNode",
+     "#00ff33",
+     "<missing>"
+    ],
+    [
+     "1",
+     "HexToHueNode_box",
+     "",
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "PoseNode",
+   "diffs": [
+    [
+     "1",
+     "Add pose",
+     "add_pose",
+     "<missing>"
+    ],
+    [
+     "1",
+     "Reset pose",
+     "reset_pose",
+     "<missing>"
+    ],
+    [
+     "1",
+     "widget_openpose",
+     {
+      "undo_history": [
+       {
+        "keypoints": [
+         [
+          241,
+          77
+         ],
+         [
+          241,
+          120
+         ],
+         [
+          191,
+          118
+         ],
+         [
+          177,
+          183
+         ],
+         [
+          163,
+          252
+         ],
+         [
+          298,
+          118
+         ],
+         [
+          317,
+          182
+         ],
+         [
+          332,
+          245
+         ],
+         [
+          225,
+          241
+         ],
+         [
+          213,
+          359
+         ],
+         [
+          215,
+          454
+         ],
+         [
+          270,
+          240
+         ],
+         [
+          282,
+          360
+         ],
+         [
+          286,
+          456
+         ],
+         [
+          232,
+          59
+         ],
+         [
+          253,
+          60
+         ],
+         [
+          225,
+          70
+         ],
+         [
+          260,
+          72
+         ]
+        ]
+       }
+      ],
+      "redo_history": [],
+      "currentCanvasSize": {
+       "width": 512,
+       "height": 512
+      },
+      "background": null,
+      "backgroundColor": null
+     },
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "IDENode",
+   "diffs": [
+    [
+     "1",
+     "Load code",
+     "-- Select code file --",
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "PainterNode",
+   "diffs": [
+    [
+     "1",
+     "Clear Canvas",
+     "clear_painer",
+     "<missing>"
+    ],
+    [
+     "1",
+     "image",
+     "Paint_1.png",
+     "example.png"
+    ],
+    [
+     "1",
+     "painter_widget",
+     {
+      "undo_history": [],
+      "redo_history": [],
+      "canvas_settings": {
+       "background": "#000000"
+      },
+      "settings": {
+       "saveImage": true,
+       "pipingSettings": {
+        "action": {
+         "name": "background",
+         "options": {
+          "sendToBack": true,
+          "scale": 1
+         }
+        },
+        "pipingChangeSize": true,
+        "pipingUpdateImage": true
+       },
+       "currentCanvasSize": {
+        "width": 512,
+        "height": 512
+       },
+       "mypaint_settings": {
+        "preset_brush_size": true,
+        "preset_brush_color": false
+       }
+      }
+     },
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "Load3D",
+   "diffs": [
+    [
+     "1",
+     "clear",
+     "clear",
+     "<missing>"
+    ],
+    [
+     "1",
+     "image",
+     {
+      "image": "threed/scene_1797240583155.png [temp]",
+      "mask": "threed/scene_mask_1797240583155.png [temp]",
+      "normal": "threed/scene_normal_1797240583154.png [temp]",
+      "camera_info": {
+       "position": {
+        "x": 10,
+        "y": 10,
+        "z": 10.000000000000002
+       },
+       "target": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+       },
+       "zoom": 1,
+       "cameraType": "perspective",
+       "quaternion": {
+        "x": -0.2798481423331213,
+        "y": 0.3647051996310008,
+        "z": 0.11591689595929511,
+        "w": 0.8804762392171493
+       },
+       "fov": 35,
+       "aspect": 1,
+       "near": 0.01,
+       "far": 10000,
+       "frustum": {
+        "left": -5,
+        "right": 5,
+        "top": 5,
+        "bottom": -5
+       }
+      },
+      "recording": "",
+      "model_3d_info": []
+     },
+     ""
+    ],
+    [
+     "1",
+     "upload 3d model",
+     "upload3dmodel",
+     "<missing>"
+    ],
+    [
+     "1",
+     "upload extra resources",
+     "uploadExtraResources",
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "Load3DAdvanced",
+   "diffs": [
+    [
+     "1",
+     "viewport_state",
+     {
+      "camera_info": {
+       "position": {
+        "x": 10,
+        "y": 10,
+        "z": 10.000000000000002
+       },
+       "target": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+       },
+       "zoom": 1,
+       "cameraType": "perspective",
+       "quaternion": {
+        "x": -0.2798481423331213,
+        "y": 0.3647051996310008,
+        "z": 0.11591689595929511,
+        "w": 0.8804762392171493
+       },
+       "fov": 35,
+       "aspect": 1,
+       "near": 0.01,
+       "far": 10000,
+       "frustum": {
+        "left": -5,
+        "right": 5,
+        "top": 5,
+        "bottom": -5
+       }
+      },
+      "model_3d_info": []
+     },
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "Preview3D",
+   "diffs": [
+    [
+     "1",
+     "image",
+     "",
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "PreviewGaussianSplat",
+   "diffs": [
+    [
+     "1",
+     "viewport_state",
+     {
+      "image": "",
+      "mask": "",
+      "normal": "",
+      "camera_info": {
+       "position": {
+        "x": 10,
+        "y": 10,
+        "z": 10.000000000000002
+       },
+       "target": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+       },
+       "zoom": 1,
+       "cameraType": "perspective",
+       "quaternion": {
+        "x": -0.2798481423331213,
+        "y": 0.3647051996310008,
+        "z": 0.11591689595929511,
+        "w": 0.8804762392171493
+       },
+       "fov": 35,
+       "aspect": 1,
+       "near": 0.01,
+       "far": 10000,
+       "frustum": {
+        "left": -5,
+        "right": 5,
+        "top": 5,
+        "bottom": -5
+       }
+      },
+      "recording": "",
+      "model_3d_info": []
+     },
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "PreviewPointCloud",
+   "diffs": [
+    [
+     "1",
+     "viewport_state",
+     {
+      "image": "",
+      "mask": "",
+      "normal": "",
+      "camera_info": {
+       "position": {
+        "x": 10,
+        "y": 10,
+        "z": 10.000000000000002
+       },
+       "target": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+       },
+       "zoom": 1,
+       "cameraType": "perspective",
+       "quaternion": {
+        "x": -0.2798481423331213,
+        "y": 0.3647051996310008,
+        "z": 0.11591689595929511,
+        "w": 0.8804762392171493
+       },
+       "fov": 35,
+       "aspect": 1,
+       "near": 0.01,
+       "far": 10000,
+       "frustum": {
+        "left": -5,
+        "right": 5,
+        "top": 5,
+        "bottom": -5
+       }
+      },
+      "recording": "",
+      "model_3d_info": []
+     },
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "SaveGLB",
+   "diffs": [
+    [
+     "1",
+     "image",
+     "",
+     "<missing>"
+    ]
+   ]
+  },
+  {
+   "type": "Save3DAdvanced",
+   "diffs": [
+    [
+     "1",
+     "viewport_state",
+     {
+      "image": "",
+      "mask": "",
+      "normal": "",
+      "camera_info": {
+       "position": {
+        "x": 10,
+        "y": 10,
+        "z": 10.000000000000002
+       },
+       "target": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+       },
+       "zoom": 1,
+       "cameraType": "perspective",
+       "quaternion": {
+        "x": -0.2798481423331213,
+        "y": 0.3647051996310008,
+        "z": 0.11591689595929511,
+        "w": 0.8804762392171493
+       },
+       "fov": 35,
+       "aspect": 1,
+       "near": 0.01,
+       "far": 10000,
+       "frustum": {
+        "left": -5,
+        "right": 5,
+        "top": 5,
+        "bottom": -5
+       }
+      },
+      "recording": "",
+      "model_3d_info": []
+     },
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "SaveGaussianSplat",
+   "diffs": [
+    [
+     "1",
+     "viewport_state",
+     {
+      "image": "",
+      "mask": "",
+      "normal": "",
+      "camera_info": {
+       "position": {
+        "x": 10,
+        "y": 10,
+        "z": 10.000000000000002
+       },
+       "target": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+       },
+       "zoom": 1,
+       "cameraType": "perspective",
+       "quaternion": {
+        "x": -0.2798481423331213,
+        "y": 0.3647051996310008,
+        "z": 0.11591689595929511,
+        "w": 0.8804762392171493
+       },
+       "fov": 35,
+       "aspect": 1,
+       "near": 0.01,
+       "far": 10000,
+       "frustum": {
+        "left": -5,
+        "right": 5,
+        "top": 5,
+        "bottom": -5
+       }
+      },
+      "recording": "",
+      "model_3d_info": []
+     },
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "SavePointCloud",
+   "diffs": [
+    [
+     "1",
+     "viewport_state",
+     {
+      "image": "",
+      "mask": "",
+      "normal": "",
+      "camera_info": {
+       "position": {
+        "x": 10,
+        "y": 10,
+        "z": 10.000000000000002
+       },
+       "target": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+       },
+       "zoom": 1,
+       "cameraType": "perspective",
+       "quaternion": {
+        "x": -0.2798481423331213,
+        "y": 0.3647051996310008,
+        "z": 0.11591689595929511,
+        "w": 0.8804762392171493
+       },
+       "fov": 35,
+       "aspect": 1,
+       "near": 0.01,
+       "far": 10000,
+       "frustum": {
+        "left": -5,
+        "right": 5,
+        "top": 5,
+        "bottom": -5
+       }
+      },
+      "recording": "",
+      "model_3d_info": []
+     },
+     ""
+    ]
+   ]
+  }
+ ],
+ "errors": [
+  [
+   "WebcamCapture",
+   "oracle: {'__error__': 'no workflow (failed in sweep2)'}"
+  ],
+  [
+   "VHS_SelectLatest",
+   "oracle: {}"
+  ],
+  [
+   "Note",
+   "oracle: {}"
+  ],
+  [
+   "MarkdownNote",
+   "oracle: {}"
+  ]
+ ],
+ "same": 1290
+}
